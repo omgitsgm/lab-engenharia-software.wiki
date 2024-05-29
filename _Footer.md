@@ -15,3 +15,4 @@ Modularidade: O sistema deve ser desenvolvido com uma arquitetura modular para f
 Testabilidade: O sistema deve ser desenvolvido com testes automatizados (unitários, de integração e de regressão) para garantir a qualidade do código durante o desenvolvimento e atualizações.
 
 # Link do vídeo
+https://www.youtube.com/watch?v=H1XTJQ7B6cE&ab_channel=GabrielMendes
