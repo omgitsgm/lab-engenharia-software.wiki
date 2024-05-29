@@ -1,7 +1,3 @@
-# Problemas
-
-# Objetivo
-
 # Planejamento da Sprint 2
 
 # Arquitetura em 4 camadas 
