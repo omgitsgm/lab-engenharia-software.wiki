@@ -16,3 +16,7 @@ https://trello.com/b/RAtHSIis/laudai
 
 # Link do vídeo
 https://www.youtube.com/watch?v=H1XTJQ7B6cE&ab_channel=GabrielMendes
+
+## Miro
+
+https://miro.com/app/board/uXjVNqcUZOM=/
