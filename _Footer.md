@@ -12,7 +12,7 @@ https://trello.com/b/RAtHSIis/laudai
 
 
 
-## Manutenção: Implementação de Logs
+## Manutenção e rastreabilidade: Implementação de Logs
 
 # Link do vídeo
 https://www.youtube.com/watch?v=H1XTJQ7B6cE&ab_channel=GabrielMendes
