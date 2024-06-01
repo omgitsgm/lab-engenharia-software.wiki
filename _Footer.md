@@ -7,12 +7,12 @@ https://trello.com/b/RAtHSIis/laudai
 <img width="588" alt="image" src="https://github.com/omgitsgm/lab-engenharia-software/assets/81049797/798a6eda-ec00-4b6a-bd48-77dac5f1f60f">
 
 # Design dos requisitos não funcionais 
-## Desempenho e escalabilidade: Load Balancer
+## Segurança
 
 
 
 
-## Manutenção e rastreabilidade: Implementação de Logs
+## Manutenção e rastreabilidade
 
 # Link do vídeo
 https://www.youtube.com/watch?v=H1XTJQ7B6cE&ab_channel=GabrielMendes
